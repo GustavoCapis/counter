@@ -1,0 +1,36 @@
+body {
+    background: rgba(28, 25, 228, 0.541);
+
+}
+
+#header {
+    color: white;
+    font-weight: bolder;
+    font-size: larger;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+}
+
+#section {
+    background: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 20px;
+    border-radius: 15px;
+    box-shadow: 10px 10px 10px rgb(78, 77, 77);
+    padding: 15px;
+}
+
+#button {
+    font-size: 17px;
+}
+
+#res {
+    padding: 20px 15px 15px 15px;
+}
+
+footer {
+    color: azure;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-style: italic;
+    text-align: center;
+}
